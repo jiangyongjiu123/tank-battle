@@ -21,4 +21,4 @@
 
 ## 在线试玩
 
-（部署到 GitHub Pages 后自动生成链接）
+👉 https://jiangyongjiu123.github.io/tank-battle/
